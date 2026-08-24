@@ -1,7 +1,7 @@
 Package: idiographic
 Type: Package
 Title: Person-Specific (Idiographic) and Heterogeneous Complex Networks
-Version: 0.3.2
+Version: 0.3.4
 Authors@R: c(
     person("Mohammed", "Saqr", role = c("aut", "cre", "cph"),
         email = "saqr@saqr.me"),
@@ -27,7 +27,8 @@ License: GPL-3
 Encoding: UTF-8
 Language: en-GB
 LazyData: TRUE
-URL: https://github.com/mohsaqr/idiographic
+URL: https://pak.dynasite.org/idiographic/,
+        https://github.com/mohsaqr/idiographic
 BugReports: https://github.com/mohsaqr/idiographic/issues
 Depends: R (>= 4.1)
 Imports: stats, utils, parallel
@@ -38,6 +39,6 @@ Config/testthat/edition: 3
 Config/roxygen2/version: 8.0.0
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2026-07-23 20:52:48 UTC; mohammedsaqr
+Packaged: 2026-08-23 17:24:35 UTC; mohammedsaqr
 Repository: CRAN
-Date/Publication: 2026-08-03 18:10:19 UTC
+Date/Publication: 2026-08-24 07:30:10 UTC
